@@ -1,0 +1,56 @@
+* {margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;}
+
+body {background-color: rgb(233, 233, 233);
+}
+
+.container {background-color: white;
+max-width: 100px;
+height: 100vh;
+margin: auto;
+
+display: flex;
+}
+
+.sidebar {
+    background-color: #97BA8A;
+    width: 25%;
+    padding: 2%;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2%;
+}
+
+.profile-picture {
+    border-radius: 50%;
+    max-width: 75%;
+}
+
+.name {font-size: 20px;
+font-weight: bold;
+}
+
+.content {
+    width: 75%;
+    padding: 2%;
+}
+
+.card {
+    border: 5px solid #97BA8A;
+    padding: 2%;
+    border-radius: 16px;
+}
+
+.card-name {
+    color: #97BA8A;
+    font-weight: bold;
+}
+
+
+
+
