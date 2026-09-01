@@ -1,56 +1,68 @@
 * {margin: 0;
 padding: 0;
-box-sizing: border-box;
-font-family: Arial, Helvetica, sans-serif;}
+box-sizing: border-box;}
 
-body {background-color: rgb(233, 233, 233);
+body {background-color: rgb(243, 243, 243);
 }
 
-.container {background-color: white;
-max-width: 100px;
-height: 100vh;
+.container {background-color: black;
+max-width: 1000px;
 margin: auto;
-
+background-color: #97BA8A;
+height: 100vh;
 display: flex;
+font-family: Arial, Helvetica, sans-serif;
 }
 
-.sidebar {
+.sidebar {color: #000000;
     background-color: #97BA8A;
     width: 25%;
-    padding: 2%;
-    color: white;
-
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2%;
+    padding: 20px;
+    gap: 10px;
 }
+
+.mainpart {color: black;
+background-color: rgb(255, 255, 255);
+width: 75%;
+padding: 20px;
+gap: 20px;}
 
 .profile-picture {
     border-radius: 50%;
     max-width: 75%;
 }
 
-.name {font-size: 20px;
+.profiledetails {display: flex;
+flex-direction: column;
+align-items: center;
+
+gap: 15px;
+
+}
+
+.name {font-weight: bold;
+font-size: 20px;}
+
+.card {border: 5px solid gainsboro;
+padding: 15px;
+border-radius: 15px;
+margin-bottom: 15px;
+}
+
+.card-name { color: rgb(63, 80, 37);
 font-weight: bold;
+font-size: 20px;
+margin-bottom: 10px;
+border-bottom: 5px #97BA8A;
+border-radius: 2.5px;
+padding-bottom: 10px;}
+
+.card-content {
+    flex-wrap: wrap;
+    font-size: small;
+    color: rgb(0, 0, 0);
+
 }
-
-.content {
-    width: 75%;
-    padding: 2%;
-}
-
-.card {
-    border: 5px solid #97BA8A;
-    padding: 2%;
-    border-radius: 16px;
-}
-
-.card-name {
-    color: #97BA8A;
-    font-weight: bold;
-}
-
-
-
-
